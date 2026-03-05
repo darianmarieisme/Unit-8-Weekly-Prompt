@@ -1,0 +1,5 @@
+Unit 8 Weekly Prompt Option 1
+Darian Marie Bruce
+Explain how creating and using classes supports Object Oriented 
+Programming and S.O.L.I.D. design principles, give specific examples
+03/05/2026
