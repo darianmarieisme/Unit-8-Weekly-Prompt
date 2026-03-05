@@ -3,3 +3,12 @@ Darian Marie Bruce
 Explain how creating and using classes supports Object Oriented 
 Programming and S.O.L.I.D. design principles, give specific examples
 03/05/2026
+
+Object oriented programming is a way that code can be structured.
+Object oriented programming can make code easier to read and reuse
+because it structures code in a way that all code related to a concept
+is bundled together. This is frequently done using classes which can act
+as blueprints for creating these objects used in object oriented
+programming. This relates to SOLID design principles because these
+principles are object oriented guidelines. 
+
